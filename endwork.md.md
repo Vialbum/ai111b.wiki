@@ -189,7 +189,7 @@ def cross(img, x, y):
 
 執行測試
 
-![image](https://github.com/Vialbum/ai111b/assets/81508614/73cef046-90e2-486d-a398-317b72f0e5a0)
+![image](https://github.com/Vialbum/ai111b/assets/81508614/54cc3b48-2713-488a-a043-642db02772b4)
 
 * 此程式為簡單小程式，只能在自己的環境遊玩，更換後便要重新訓練
 
