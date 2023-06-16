@@ -5,6 +5,8 @@
 
 程式碼以老師提供的程式範例進行修改，使用chatGPT輔助修改程式
 
+程式碼 .py
+
 ```
 import random
 
