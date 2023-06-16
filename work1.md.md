@@ -1,8 +1,8 @@
 # 習題 1
 
-程式框架為老師給的程式，使用chatGPT輔助修改程式
+程式框架為老師給的程式碼，使用chatGPT輔助修改程式
 
-程式碼
+* 程式碼
 ```
 import matplotlib.pyplot as plt
 import numpy as np
@@ -62,7 +62,8 @@ plt.plot(x, y_predicted, label='Fitted line')
 plt.legend()
 plt.show()
 ```
-執行結果
+
+* 執行結果
 
 ![image](https://github.com/Vialbum/ai111b/assets/81508614/f27d2e5f-0265-4d2f-a018-5761590e2fe7)
 
