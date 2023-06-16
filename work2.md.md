@@ -57,11 +57,11 @@ print('Optimized s:', s_optimized)
 print('circle_length(s_optimized) =', circle_length(s_optimized))
 ```
 
-範例的執行結果
+* 範例的執行結果
 
 ![image](https://github.com/Vialbum/ai111b/assets/81508614/51d77c7a-d09d-4cdb-affb-be4a86b1e6f8)
 
-修改後的執行結果
+* 修改後的執行結果
 
 ![image](https://github.com/Vialbum/ai111b/assets/81508614/8e614f30-2b85-4e7d-9945-42f271b1243b)
 
