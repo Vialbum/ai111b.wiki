@@ -193,7 +193,7 @@ def cross(img, x, y):
 
 * 此程式為簡單小程式，只能在自己的環境遊玩，更換後便要重新訓練
 
-## 參考自：
+## 引用來源：
 
 [【Python AI】- AI 下棋訓練](https://www.youtube.com/watch?v=ESyTr-Ol-nY)
 
