@@ -196,4 +196,5 @@ def cross(img, x, y):
 ## 參考自：
 
 [【Python AI】- AI 下棋訓練](https://www.youtube.com/watch?v=ESyTr-Ol-nY)
-[完整程式碼連結](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbHd6QXF1bDFKVXdhUTdNREhPNkJPLUNlLWFpZ3xBQ3Jtc0tteGVRX0xfby03bl81ZFlrdmZ6QmtWZFlJNm5nQVVVa1ByVFo5bVJrSTAwTmJvcnVLLXI0NTF3ZDZmam5oZ2RGTjlyNEtXTThwYzdZb2xnaVBlUWNMLTZZNDhiM3RBQkNsWlVFTC1iYzdnRm9ONlAzbw&q=https%3A%2F%2Fgithub.com%2FkmolLin%2Fyt_code_share%2Ftree%2Fmaster%2Fdqnlearn&v=ESyTr-Ol-nY)
+
+[完整程式碼連結](https://github.com/kmolLin/yt_code_share/tree/master/dqnlearn)
