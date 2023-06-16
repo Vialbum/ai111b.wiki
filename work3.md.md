@@ -6,7 +6,7 @@
 
 不過大致上沒有太大的更動，所以以理解為主。
 
-* 程式碼
+* 程式碼 .py
 ```
 objs = ["people : ", "wolf : ", "sheep : ", "vegetable : "]
 state = [0, 0, 0, 0]
